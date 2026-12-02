@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virtual Bank - Digital Banking Experience</title>
+
+<!-- TrueEngage Video Call Widget -->
+<script async src="https://asset.trueengage.com/accounts/cec5536c-f691-4c47-b540-dea806bd8611/widget.js"></script>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Segoe UI, Arial, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(135deg, #0054A6, #0084FF);
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                url('https://images.unsplash.com/photo-1556740749-887f6717d7e4');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #00C853;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 18px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #0054A6;
+}
+
+.balance {
+    font-size: 36px;
+    font-weight: bold;
+    color: #00A651;
+}
+
+.video-section {
+    background: white;
+    border-radius: 15px;
+    margin-top: 40px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.video-section h2 {
+    color: #0054A6;
+    margin-bottom: 15px;
+}
+
+.video-section p {
+    margin-bottom: 25px;
+}
+
+.video-btn {
+    background: #0054A6;
+    color: white;
+    border: none;
+    padding: 16px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.rm-section {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.rm-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #ddd;
+}
+
+footer {
+    margin-top: 50px;
+    background: #0B1F3A;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:768px){
+    .rm-section{
+        flex-direction: column;
+        text-align:center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">🏦 VirtualBank</div>
+
+    <div class="nav">
+        <a href="#">Accounts</a>
+        <a href="#">Payments</a>
+        <a href="#">Investments</a>
+        <a href="#">Support</a>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Bank Anytime, Meet Face-to-Face Anywhere</h1>
+    <p>Connect instantly with our Digital Relationship Managers through secure video banking.</p>
+
+    <a class="btn" href="#video-banking">
+        Start Banking
+    </a>
+</section>
+
+<div class="container">
+
+    <div class="cards">
+        <div class="card">
+            <h3>Available Balance</h3>
+            <div class="balance">$125,560</div>
+        </div>
+
+        <div class="card">
+            <h3>Investment Portfolio</h3>
+            <p>$420,300 Assets Under Management</p>
+        </div>
+
+        <div class="card">
+            <h3>Mortgage Account</h3>
+            <p>Outstanding Balance: $185,000</p>
+        </div>
+    </div>
+
+    <div class="rm-section">
+
+        <img class="rm-avatar"
+             src="https://randomuser.me/api/portraits/women/44.jpg"
+             alt="Relationship Manager">
+
+        <div>
+            <h2>Your Digital Relationship Manager</h2>
+            <p>
+                Sarah Tan<br>
+                Senior Wealth Advisor
+            </p>
+
+            <p>
+                Available now for instant video consultation.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="video-section" id="video-banking">
+        <h2>Video Banking Service</h2>
+
+        <p>
+            Speak directly with a banking specialist for account
+            
